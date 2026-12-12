@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>غلاف مطبوع · بلدنا والأمة العربية (نموذج تصميم مقترح)</title>
+<title>غلاف مطبوع — بلدنا والأمة العربية (نموذج تصميم مقترح)</title>
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,7 +19,7 @@ html,body{background:#E9EBEE;font-family:'Cairo',Tahoma,Arial,sans-serif;color:v
   -webkit-print-color-adjust:exact;print-color-adjust:exact}
 .page{
   width:297mm;height:420mm;background:#fff;margin:10mm auto;
-  padding:9mm 11mm 7mm;display:flex;flex-direction:column;gap:4mm;
+  padding:9mm 11mm 7mm;display:flex;flex-direction:column;gap:3.6mm;
   box-shadow:0 10px 40px rgba(0,0,0,.18);
 }
 @media print{ .page{margin:0;box-shadow:none} html,body{background:#fff} }
@@ -42,48 +42,60 @@ html,body{background:#E9EBEE;font-family:'Cairo',Tahoma,Arial,sans-serif;color:v
 .lead{display:grid;grid-template-columns:1fr 82mm;gap:6mm}
 .kick{display:inline-flex;align-items:center;gap:2.4mm;font-size:9pt;font-weight:900;letter-spacing:.6px;color:var(--rust)}
 .kick::before{content:"";width:6mm;height:.9mm;background:var(--rust)}
-.lead h1{font-size:36pt;font-weight:900;line-height:1.12;letter-spacing:-1.2px;margin-top:2.4mm}
-.lead .deck{font-size:12.4pt;line-height:1.62;color:var(--muted);margin-top:3.4mm;max-width:172mm}
-.lead .by{display:flex;gap:4mm;align-items:center;font-size:8.8pt;font-weight:800;color:var(--muted);margin-top:3mm}
-.lead .by b{color:var(--ink)}
-.lead .by .dot{width:1.4mm;height:1.4mm;border-radius:50%;background:var(--line)}
-.lead figure{margin-top:4.4mm;border:.3mm solid var(--line)}
-.lead figure img{width:100%;height:128mm;object-fit:cover;display:block}
+.lead h1{font-size:33pt;font-weight:900;line-height:1.14;letter-spacing:-1.1px;margin-top:2.2mm}
+.lead .deck{font-size:11.6pt;line-height:1.6;color:var(--muted);margin-top:3mm;max-width:172mm}
+
+/* writer blocks */
+.by{display:flex;align-items:flex-start;gap:4.5mm;margin-top:3.2mm}
+.by .wr{text-align:center;flex:0 0 auto}
+.by .wr img{width:15mm;height:15mm;border-radius:50%;object-fit:cover;border:.35mm solid var(--line);display:block;margin:0 auto}
+.by .wr span{display:block;font-size:7.6pt;font-weight:900;margin-top:1mm;line-height:1.2;white-space:nowrap}
+.by .bym{display:flex;flex-direction:column;justify-content:center;gap:.9mm;padding-top:1mm}
+.by .bym b{font-size:9.2pt;font-weight:900}
+.by .bym span{font-size:8pt;font-weight:700;color:var(--muted)}
+
+.lead figure{margin-top:3.6mm;border:.3mm solid var(--line)}
+.lead figure img{width:100%;height:89mm;object-fit:cover;display:block}
 .lead figcaption{font-size:7.8pt;color:var(--muted);padding:1.6mm 2.4mm;border-top:.3mm solid var(--line);background:var(--soft)}
 
 /* side column */
-.side{display:flex;flex-direction:column;gap:4mm;border-inline-start:.6mm solid var(--ink);padding-inline-start:5mm}
+.side{display:flex;flex-direction:column;gap:3.6mm;border-inline-start:.6mm solid var(--ink);padding-inline-start:5mm}
 .side h2{font-size:11pt;font-weight:900;color:var(--navy);padding-bottom:1.6mm;border-bottom:.3mm solid var(--line)}
-.side .it{padding:2.6mm 0;border-bottom:.25mm solid var(--line)}
+.side .it{padding:2.2mm 0;border-bottom:.25mm solid var(--line)}
 .side .it:last-child{border-bottom:0}
-.side .it h3{font-size:10.4pt;font-weight:800;line-height:1.45}
-.side .it span{display:block;font-size:7.6pt;color:var(--muted);font-weight:700;margin-top:.8mm}
+.side .it h3{font-size:10.2pt;font-weight:800;line-height:1.45}
+.side .it span{display:block;font-size:7.6pt;color:var(--muted);font-weight:700;margin-top:.7mm}
 .pray{border:.5mm solid var(--navy);padding:3mm;margin-top:auto}
 .pray h4{font-size:8.4pt;font-weight:900;color:var(--navy);margin-bottom:1.6mm}
-.pray .row{display:flex;justify-content:space-between;font-size:8pt;font-weight:700;padding:.7mm 0;color:var(--muted)}
+.pray .row{display:flex;justify-content:space-between;font-size:8pt;font-weight:700;padding:.6mm 0;color:var(--muted)}
 .pray .row b{color:var(--ink);font-weight:900}
 
 /* ---------- second band ---------- */
 .band{display:grid;grid-template-columns:repeat(3,1fr);gap:6mm;border-top:1.1mm solid var(--ink);padding-top:3.4mm}
 .col h3{display:flex;align-items:center;gap:2mm;font-size:11.4pt;font-weight:900;padding-bottom:1.8mm;border-bottom:.6mm solid var(--ink)}
 .col h3 i{width:2.6mm;height:2.6mm;display:block;border-radius:.6mm}
-.col .n{padding:2.4mm 0;border-bottom:.25mm solid var(--line)}
-.col .n h4{font-size:10.2pt;font-weight:800;line-height:1.45}
-.col .n p{font-size:8pt;color:var(--muted);line-height:1.55;margin-top:.8mm}
-.col .n span{display:block;font-size:7.4pt;color:var(--muted);font-weight:700;margin-top:.6mm}
+.col .n{display:grid;grid-template-columns:19mm 1fr;gap:2.6mm;padding:2.4mm 0;border-bottom:.25mm solid var(--line);align-items:start;min-height:21mm}
+.col .n .wr{text-align:center;padding-top:.4mm}
+.col .n .wr img{width:13mm;height:13mm;border-radius:50%;object-fit:cover;border:.3mm solid var(--line);display:block;margin:0 auto}
+.col .n .wr span{display:block;font-size:6.4pt;font-weight:900;line-height:1.18;margin-top:1mm;overflow-wrap:anywhere;word-break:break-word}
+.col .n h4{font-size:10.2pt;font-weight:800;line-height:1.42}
+.col .n p{font-size:8pt;color:var(--muted);line-height:1.5;margin-top:.9mm}
+.col .n .pg{display:block;font-size:7.4pt;color:var(--muted);font-weight:700;margin-top:.7mm}
 
 /* ---------- bottom band ---------- */
 .bottom{display:grid;grid-template-columns:1.55fr 62mm;gap:6mm;margin-top:auto;border-top:1.1mm solid var(--ink);padding-top:3.4mm}
 .quote{border-inline-start:1.2mm solid var(--rust);padding-inline-start:4mm}
 .quote .lab{font-size:8.4pt;font-weight:900;color:var(--rust);letter-spacing:.4px}
 .quote h3{font-size:15pt;font-weight:900;line-height:1.4;margin-top:1.6mm}
-.quote p{font-size:9.4pt;line-height:1.6;color:var(--muted);margin-top:1.6mm}
-.quote .who{font-size:8.4pt;font-weight:900;margin-top:2mm}
-.quote .who span{font-weight:700;color:var(--muted)}
+.quote p{font-size:9.2pt;line-height:1.55;color:var(--muted);margin-top:1.6mm}
+.quote .who{display:flex;align-items:center;gap:3.4mm;margin-top:2.4mm}
+.quote .who img{width:13mm;height:13mm;border-radius:50%;object-fit:cover;border:.3mm solid var(--line)}
+.quote .who b{display:block;font-size:9pt;font-weight:900}
+.quote .who span{display:block;font-size:7.6pt;font-weight:700;color:var(--muted)}
 .adbox{border:.5mm dashed #7A7F88;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:3mm;gap:1mm}
 .adbox .l{font-size:7.2pt;font-weight:900;letter-spacing:1px;color:var(--muted);border:.25mm solid var(--line);padding:.6mm 2mm;border-radius:1mm}
-.adbox b{font-size:10.4pt;font-weight:900;color:var(--navy)}
-.adbox span{font-size:7.6pt;color:var(--muted);font-weight:700}
+.adbox b{display:block;font-size:10.4pt;font-weight:900;color:var(--navy);text-align:center}
+.adbox span{display:block;font-size:7.6pt;color:var(--muted);font-weight:700;text-align:center}
 
 /* ---------- footer ---------- */
 .foot{display:flex;align-items:center;justify-content:space-between;gap:6mm;border-top:.6mm solid var(--ink);padding-top:2.4mm;font-size:8pt;font-weight:700;color:var(--muted)}
@@ -95,7 +107,7 @@ html,body{background:#E9EBEE;font-family:'Cairo',Tahoma,Arial,sans-serif;color:v
 <div class="page">
 
   <div class="strip">
-    <span><b>السبت 12 ديسمبر 2026</b><span class="hij"> · 3 رجب 1448هـ</span></span>
+    <span><b>السبت 12 ديسمبر 2026</b> · 3 رجب 1448هـ</span>
     <span class="grow"></span>
     <span class="sample">نموذج تصميم مقترح · ليس عددًا حقيقيًا</span>
     <span class="grow"></span>
@@ -116,7 +128,10 @@ html,body{background:#E9EBEE;font-family:'Cairo',Tahoma,Arial,sans-serif;color:v
       <div class="kick">ملف خاص</div>
       <h1>التعليم الفني على طاولة الحكومة: خطة عشر سنوات تربط المناهج بسوق العمل</h1>
       <p class="deck">برنامج مرحلي يبدأ بالمحافظات الأكثر كثافة سكانية، ويعيد ترتيب التدريب المهني مع القطاع الخاص، وسط مطالب بتوفير معلمين مدربين قبل التوسع في المدارس الجديدة.</p>
-      <div class="by"><b>القاهرة · قسم السياسة</b><span class="dot"></span><span>تحقيق · صفحة 3</span><span class="dot"></span><span>7 دقائق قراءة</span></div>
+      <div class="by">
+        <div class="wr"><img src="av-01.jpg" alt="صورة الكاتب"><span>أحمد فتحي</span></div>
+        <div class="bym"><b>قسم السياسة</b><span>تحقيق · صفحة 3 · 7 دقائق قراءة</span></div>
+      </div>
       <figure>
         <img src="img-lead.jpg" alt="رسم توضيحي لمدينة مصرية على النيل عند الشروق">
         <figcaption>رسم توضيحي · نموذج تصميم مقترح</figcaption>
@@ -146,21 +161,48 @@ html,body{background:#E9EBEE;font-family:'Cairo',Tahoma,Arial,sans-serif;color:v
   <section class="band">
     <div class="col">
       <h3><i style="background:#8A2B00"></i> سياسة</h3>
-      <div class="n"><h4>الحكومة تعرض برنامجها المرحلي لتحديث المناهج</h4><p>عرض تفصيلي أمام لجنة مشتركة، وأسئلة عن مصدر التمويل وجدول التنفيذ.</p><span>صفحة 2</span></div>
-      <div class="n"><h4>لجنة المحافظات تناقش خطة الاستثمار المحلي</h4><span>صفحة 4</span></div>
-      <div class="n"><h4>ملف المياه يعود إلى مقدمة المشاورات البرلمانية</h4><span>صفحة 4</span></div>
+      <div class="n">
+        <div class="wr"><img src="av-02.jpg" alt="صورة الكاتبة"><span>ياسمين حسن</span></div>
+        <div><h4>الحكومة تعرض برنامجها المرحلي لتحديث المناهج</h4><p>عرض تفصيلي أمام لجنة مشتركة، وأسئلة عن مصدر التمويل وجدول التنفيذ.</p><span class="pg">صفحة 2</span></div>
+      </div>
+      <div class="n">
+        <div class="wr"><img src="av-03.jpg" alt="صورة الكاتب"><span>كريم الصاوي</span></div>
+        <div><h4>لجنة المحافظات تناقش خطة الاستثمار المحلي</h4><span class="pg">صفحة 4</span></div>
+      </div>
+      <div class="n">
+        <div class="wr"><img src="av-04.jpg" alt="صورة الكاتبة"><span>منى عبد الرحمن</span></div>
+        <div><h4>ملف المياه يعود إلى مقدمة المشاورات البرلمانية</h4><span class="pg">صفحة 4</span></div>
+      </div>
     </div>
     <div class="col">
       <h3><i style="background:#0B5D6B"></i> اقتصاد</h3>
-      <div class="n"><h4>الصادرات غير البترولية ترتفع للشهر الثالث</h4><p>مكاسب في الصناعات الغذائية والهندسية، وتوقعات بتحسن أرقام الربع الأخير.</p><span>صفحة 7</span></div>
-      <div class="n"><h4>تسهيلات جديدة لتمويل الشركات الصغيرة</h4><span>صفحة 8</span></div>
-      <div class="n"><h4>قطاع السياحة يسجل أعلى معدلاته في خمس سنوات</h4><span>صفحة 8</span></div>
+      <div class="n">
+        <div class="wr"><img src="av-05.jpg" alt="صورة الكاتبة"><span>هالة منصور</span></div>
+        <div><h4>الصادرات غير البترولية ترتفع للشهر الثالث</h4><p>مكاسب في الصناعات الغذائية والهندسية، وتوقعات بتحسن أرقام الربع الأخير.</p><span class="pg">صفحة 7</span></div>
+      </div>
+      <div class="n">
+        <div class="wr"><img src="av-06.jpg" alt="صورة الكاتب"><span>طارق سليم</span></div>
+        <div><h4>تسهيلات جديدة لتمويل الشركات الصغيرة</h4><span class="pg">صفحة 8</span></div>
+      </div>
+      <div class="n">
+        <div class="wr"><img src="av-07.jpg" alt="صورة الكاتبة"><span>نورهان إبراهيم</span></div>
+        <div><h4>قطاع السياحة يسجل أعلى معدلاته في خمس سنوات</h4><span class="pg">صفحة 8</span></div>
+      </div>
     </div>
     <div class="col">
       <h3><i style="background:#1F6B3A"></i> تعليم ومحافظات</h3>
-      <div class="n"><h4>جامعات تعلن مسارات جديدة للدراسة المسائية</h4><p>برامج مهنية قصيرة تستهدف العاملين، مع جداول تناسب مواعيد العمل.</p><span>صفحة 11</span></div>
-      <div class="n"><h4>محافظات الدلتا تبدأ تطوير الأسواق المركزية</h4><span>صفحة 12</span></div>
-      <div class="n"><h4>افتتاح معرض الكتاب بالمحافظات في دورته الجديدة</h4><span>صفحة 13</span></div>
+      <div class="n">
+        <div class="wr"><img src="av-08.jpg" alt="صورة الكاتب"><span>مصطفى عادل</span></div>
+        <div><h4>جامعات تعلن مسارات جديدة للدراسة المسائية</h4><p>برامج مهنية قصيرة تستهدف العاملين، مع جداول تناسب مواعيد العمل.</p><span class="pg">صفحة 11</span></div>
+      </div>
+      <div class="n">
+        <div class="wr"><img src="av-09.jpg" alt="صورة الكاتب"><span>سامح رشدي</span></div>
+        <div><h4>محافظات الدلتا تبدأ تطوير الأسواق المركزية</h4><span class="pg">صفحة 12</span></div>
+      </div>
+      <div class="n">
+        <div class="wr"><img src="av-10.jpg" alt="صورة الكاتبة"><span>دينا فؤاد</span></div>
+        <div><h4>افتتاح معرض الكتاب بالمحافظات في دورته الجديدة</h4><span class="pg">صفحة 13</span></div>
+      </div>
     </div>
   </section>
 
@@ -169,7 +211,10 @@ html,body{background:#E9EBEE;font-family:'Cairo',Tahoma,Arial,sans-serif;color:v
       <div class="lab">مقال الافتتاح</div>
       <h3>لماذا نحتاج صحافة محلية أقوى؟</h3>
       <p>الخبر الذي لا يجد من يغطيه في قريته، يجده الجميع متأخرًا في العناوين الكبرى. الصحافة المحلية ليست ترفًا، بل هي الطريقة التي يعرف بها الناس ما يحدث في الشارع المجاور قبل أن يصبح رقمًا في تقرير سنوي.</p>
-      <div class="who">محمود عبد العال <span>، كاتب صحفي</span></div>
+      <div class="who">
+        <img src="av-11.jpg" alt="صورة الكاتب">
+        <div><b>محمود عبد العال</b><span>كاتب صحفي</span></div>
+      </div>
     </div>
     <div class="adbox">
       <span class="l">مساحة إعلانية</span>
@@ -180,7 +225,7 @@ html,body{background:#E9EBEE;font-family:'Cairo',Tahoma,Arial,sans-serif;color:v
 
   <div class="foot">
     <span class="note">نموذج تصميم مقترح للعرض فقط، لا يُنشر، ولا يمثل جريدة بلدنا والأمة العربية</span>
-    <span>العناوين والنصوص والأسماء تجريبية من إعداد المصمم</span>
+    <span>العناوين والنصوص والأسماء والصور تجريبية من إعداد المصمم</span>
     <span class="pg">الصفحة الأولى</span>
   </div>
 
