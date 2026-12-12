@@ -38,6 +38,12 @@ html,body{background:#E9EBEE;font-family:'Cairo',Tahoma,Arial,sans-serif;color:v
 .mast .sub .tag{letter-spacing:1.4px;color:var(--ink)}
 .mast .sub .it{white-space:nowrap}
 
+.ptime{display:flex;align-items:center;justify-content:space-between;gap:4mm;background:var(--soft);
+  border-bottom:.5mm solid var(--ink);padding:1.6mm 3mm;font-size:7.6pt;font-weight:700;color:var(--muted)}
+.ptime b{font-weight:900;color:var(--navy)}
+.ptime span{white-space:nowrap}
+.ptime span b{color:var(--ink)}
+
 /* ---------- lead ---------- */
 .lead{display:grid;grid-template-columns:1fr 82mm;gap:6mm}
 .kick{display:inline-flex;align-items:center;gap:2.4mm;font-size:9pt;font-weight:900;letter-spacing:.6px;color:var(--rust)}
@@ -61,14 +67,13 @@ html,body{background:#E9EBEE;font-family:'Cairo',Tahoma,Arial,sans-serif;color:v
 /* side column */
 .side{display:flex;flex-direction:column;gap:3.6mm;border-inline-start:.6mm solid var(--ink);padding-inline-start:5mm}
 .side h2{font-size:11pt;font-weight:900;color:var(--navy);padding-bottom:1.6mm;border-bottom:.3mm solid var(--line)}
-.side .it{padding:2.2mm 0;border-bottom:.25mm solid var(--line)}
-.side .it:last-child{border-bottom:0}
-.side .it h3{font-size:10.2pt;font-weight:800;line-height:1.45}
-.side .it span{display:block;font-size:7.6pt;color:var(--muted);font-weight:700;margin-top:.7mm}
-.pray{border:.5mm solid var(--navy);padding:3mm;margin-top:auto}
-.pray h4{font-size:8.4pt;font-weight:900;color:var(--navy);margin-bottom:1.6mm}
-.pray .row{display:flex;justify-content:space-between;font-size:8pt;font-weight:700;padding:.6mm 0;color:var(--muted)}
-.pray .row b{color:var(--ink);font-weight:900}
+.side .it{display:grid;grid-template-columns:19mm 1fr;gap:2.6mm;padding:2.1mm 0;border-bottom:.25mm solid var(--line);align-items:start}
+.side .it:last-of-type{border-bottom:0}
+.side .it .wr{text-align:center;padding-top:.3mm}
+.side .it .wr img{width:10.5mm;height:10.5mm;border-radius:50%;object-fit:cover;border:.3mm solid var(--line);display:block;margin:0 auto}
+.side .it .wr span{display:block;font-size:5.8pt;font-weight:900;line-height:1.12;margin-top:.8mm;white-space:nowrap}
+.side .it h3{font-size:9.7pt;font-weight:800;line-height:1.4}
+.side .it .meta{display:block;font-size:7.3pt;color:var(--muted);font-weight:700;margin-top:.6mm}
 
 /* ---------- second band ---------- */
 .band{display:grid;grid-template-columns:repeat(3,1fr);gap:6mm;border-top:1.1mm solid var(--ink);padding-top:3.4mm}
@@ -123,6 +128,11 @@ html,body{background:#E9EBEE;font-family:'Cairo',Tahoma,Arial,sans-serif;color:v
     </div>
   </header>
 
+  <div class="ptime">
+    <b>مواقيت الصلاة · القاهرة</b>
+    <span>الفجر <b>05:09</b></span><span>الظهر <b>11:49</b></span><span>العصر <b>14:38</b></span><span>المغرب <b>16:56</b></span><span>العشاء <b>18:19</b></span>
+  </div>
+
   <section class="lead">
     <div>
       <div class="kick">ملف خاص</div>
@@ -140,20 +150,33 @@ html,body{background:#E9EBEE;font-family:'Cairo',Tahoma,Arial,sans-serif;color:v
 
     <aside class="side">
       <h2>أهم الأخبار</h2>
-      <div class="it"><h3>الصادرات غير البترولية ترتفع للشهر الثالث على التوالي</h3><span>اقتصاد · صفحة 7</span></div>
-      <div class="it"><h3>قمة إقليمية مرتقبة لبحث ملف الطاقة والمياه</h3><span>عرب وعوالم · صفحة 9</span></div>
-      <div class="it"><h3>البرلمان يبحث تعديلات على قواعد العمل النيابي</h3><span>أحزاب ونواب · صفحة 5</span></div>
-      <div class="it"><h3>جامعات تعلن مسارات جديدة للدراسة المسائية</h3><span>تعليم · صفحة 11</span></div>
-      <div class="it"><h3>المنتخب يستعد لمعسكر مغلق قبل التصفيات</h3><span>رياضة · صفحة 14</span></div>
-      <div class="it"><h3>حملة قومية للتطعيم تبدأ من المدارس</h3><span>صحة · صفحة 10</span></div>
-      <div class="it"><h3>محافظات الدلتا تبدأ تطوير الأسواق المركزية</h3><span>محافظات · صفحة 12</span></div>
-      <div class="pray">
-        <h4>مواقيت الصلاة · القاهرة</h4>
-        <div class="row"><span>الفجر</span><b>05:09</b></div>
-        <div class="row"><span>الظهر</span><b>11:49</b></div>
-        <div class="row"><span>العصر</span><b>14:38</b></div>
-        <div class="row"><span>المغرب</span><b>16:56</b></div>
-        <div class="row"><span>العشاء</span><b>18:19</b></div>
+      <div class="it">
+        <div class="wr"><img src="av-13.jpg" alt="صورة الكاتب"><span>هشام كمال</span></div>
+        <div><h3>البنك المركزي يثبت أسعار الفائدة في اجتماعه الأخير</h3><span class="meta">اقتصاد · صفحة 7</span></div>
+      </div>
+      <div class="it">
+        <div class="wr"><img src="av-14.jpg" alt="صورة الكاتب"><span>رانيا سمير</span></div>
+        <div><h3>قمة إقليمية مرتقبة لبحث ملف الطاقة والمياه</h3><span class="meta">عرب وعوالم · صفحة 9</span></div>
+      </div>
+      <div class="it">
+        <div class="wr"><img src="av-15.jpg" alt="صورة الكاتب"><span>أيمن لطفي</span></div>
+        <div><h3>البرلمان يبحث تعديلات على قواعد العمل النيابي</h3><span class="meta">أحزاب ونواب · صفحة 5</span></div>
+      </div>
+      <div class="it">
+        <div class="wr"><img src="av-16.jpg" alt="صورة الكاتب"><span>ليلى مراد</span></div>
+        <div><h3>التعليم تعلن ضوابط جديدة للامتحانات الشهرية</h3><span class="meta">تعليم · صفحة 6</span></div>
+      </div>
+      <div class="it">
+        <div class="wr"><img src="av-17.jpg" alt="صورة الكاتب"><span>سمير عادل</span></div>
+        <div><h3>المنتخب يستعد لمعسكر مغلق قبل التصفيات</h3><span class="meta">رياضة · صفحة 14</span></div>
+      </div>
+      <div class="it">
+        <div class="wr"><img src="av-18.jpg" alt="صورة الكاتب"><span>ندى حسين</span></div>
+        <div><h3>حملة قومية للتطعيم تبدأ من المدارس</h3><span class="meta">صحة · صفحة 10</span></div>
+      </div>
+      <div class="it">
+        <div class="wr"><img src="av-19.jpg" alt="صورة الكاتب"><span>شريف عبده</span></div>
+        <div><h3>تطوير كورنيش المنصورة يدخل مرحلته الثانية</h3><span class="meta">محافظات · صفحة 12</span></div>
       </div>
     </aside>
   </section>
