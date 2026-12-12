@@ -308,10 +308,12 @@ footer a:hover{color:var(--navy)}
   .util .u-pray{display:none}
   .util .hij{display:none}
   .masthead{padding:12px 0}
-  .masthead .shell{flex-wrap:wrap;gap:12px}
+  .masthead .shell{flex-direction:column;align-items:stretch;gap:10px}
+  .brand{width:100%}
   .mono{width:48px;height:48px;font-size:26px;border-radius:13px}
-  .mh-end{margin-inline-start:0;width:100%;justify-content:space-between;gap:10px}
-  .issue{border:0;padding:0;text-align:start;display:flex;align-items:baseline;gap:5px;white-space:nowrap}
+  .mh-end{margin-inline-start:0;width:100%;justify-content:space-between;flex-wrap:wrap;gap:8px}
+  .btn{padding:10px 15px;font-size:13.5px}
+  .issue{border:0;padding:0;text-align:start;display:flex;align-items:baseline;gap:5px;white-space:nowrap;flex:1 1 100%}
   .issue b{display:inline;font-size:13.5px}
   .brand .tg{font-size:11px;letter-spacing:.6px}
   .nav a{font-size:14px;padding:11px 11px 9px}
